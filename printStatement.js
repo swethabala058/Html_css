@@ -1,0 +1,15 @@
+/*a=10;
+b="sece";
+c=true;
+d=a+b;
+e=b+c;
+f=a+b+c;
+console.log(d);
+console.log(e);
+console.log(f);
+a=10;
+if(a%2==0){
+    console.log("even");
+}else{
+    console.log("odd");
+}*/
