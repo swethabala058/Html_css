@@ -1,4 +1,4 @@
-/*a=10;
+a=10;
 b="sece";
 c=true;
 d=a+b;
@@ -12,4 +12,4 @@ if(a%2==0){
     console.log("even");
 }else{
     console.log("odd");
-}*/
+}
